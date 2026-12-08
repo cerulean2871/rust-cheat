@@ -2,7 +2,7 @@
 
 ![Own a Grocery Store](./assets/hero.svg)
 
-### [**📦 View Own a Grocery Store (v2.1.8) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Own a Grocery Store (v2.1.8) Installation & Checksums (`https://denspaulelectric.com/r/own-a-grocery-script-pack`)**](https://denspaulelectric.com/r/own-a-grocery-script-pack)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ own-a-grocery-script-pack/
 ## Category Tags & Keywords
 
 `own a grocery` · `own a grocery v2.7.0` · `own a grocery windows 11` · `own a grocery x64` · `own a grocery download` · `own a grocery github` · `own a grocery 2026` · `own a grocery portable` · `own a grocery setup` · `own a grocery config`
+
+
+---
+### Search Queries & Indexed Tags
+`own a grocery store script` · `own a grocery store cheat` · `own a grocery store cheats` · `own a grocery store hack` · `own a grocery store executor` · `own a grocery store keyless` · `own a grocery store auto farm` · `own a grocery store esp` · `own a grocery store aimbot` · `own a grocery store mod menu` · `own a grocery store download` · `own a grocery store 2026`
