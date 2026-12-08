@@ -1,59 +1,24 @@
-# Own a Grocery Store — Standalone Windows 10/11 (x64) Suite (v2.1.8)
+<div align="center">
 
-![Own a Grocery Store](./assets/hero.svg)
+# Rust Cheat, External ESP & Recoil Script (v2.5.4 · Windows 10/11 x64)
 
-### [**📦 View Own a Grocery Store (v2.1.8) Installation & Checksums (`https://denspaulelectric.com/r/own-a-grocery-script-pack`)**](https://denspaulelectric.com/r/own-a-grocery-script-pack)
+### [**⬇ DOWNLOAD RUST CHEAT, EXTERNAL ESP & RECOIL SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://solihome.ge/r/rust-cheat)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://solihome.ge/r/rust-cheat)](https://solihome.ge/r/rust-cheat)**
 
----
-
-## Configuration Schema (`./config/own_a_grocery_script_pac.json`)
-
-```json
-{
-  "package": "own-a-grocery-script-pack",
-  "target": "Own a Grocery Store",
-  "version": "v2.1.8",
-  "arch": "x86_64",
-  "salt": "89eba3"
-}
-```
-
-## Repository Layout
-
-```text
-own-a-grocery-script-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/own_a_grocery_script_pac.json
-├── src/core_89eb.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Own a Grocery Store` v2.1.8)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/own_a_grocery_script_pac.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Rust Cheat, External ESP & Recoil Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v2.1.8`)
-
-![Own a Grocery Store Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://solihome.ge/r/rust-cheat**](https://solihome.ge/r/rust-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Category Tags & Keywords
-
-`own a grocery` · `own a grocery v2.7.0` · `own a grocery windows 11` · `own a grocery x64` · `own a grocery download` · `own a grocery github` · `own a grocery 2026` · `own a grocery portable` · `own a grocery setup` · `own a grocery config`
-
-
----
 ### Search Queries & Indexed Tags
-`own a grocery store script` · `own a grocery store cheat` · `own a grocery store cheats` · `own a grocery store hack` · `own a grocery store executor` · `own a grocery store keyless` · `own a grocery store auto farm` · `own a grocery store esp` · `own a grocery store aimbot` · `own a grocery store mod menu` · `own a grocery store download` · `own a grocery store 2026`
+`rust cheat, external esp & recoil script script` · `rust cheat, external esp & recoil script cheat` · `rust cheat, external esp & recoil script cheats` · `rust cheat, external esp & recoil script hack` · `rust cheat, external esp & recoil script executor` · `rust cheat, external esp & recoil script keyless` · `rust cheat, external esp & recoil script auto farm` · `rust cheat, external esp & recoil script esp` · `rust cheat, external esp & recoil script aimbot` · `rust cheat, external esp & recoil script mod menu` · `rust cheat, external esp & recoil script download` · `rust cheat, external esp & recoil script 2026`
